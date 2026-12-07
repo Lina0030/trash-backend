@@ -1,0 +1,40 @@
+{
+  "points": [
+    {
+      "id": 1,
+      "latitude": 43.498543664809674,
+      "longitude": 39.89343345281079,
+      "status": "red"
+    },
+    {
+      "id": 2,
+      "latitude": 43.49695861812136,
+      "longitude": 39.89352331755732,
+      "status": "red"
+    },
+    {
+      "id": 3,
+      "latitude": 43.49858066292166,
+      "longitude": 39.89241968704167,
+      "status": "red"
+    },
+    {
+      "id": 4,
+      "latitude": 43.50009142313725,
+      "longitude": 39.89084391801114,
+      "status": "green"
+    },
+    {
+      "id": 5,
+      "latitude": 43.496638257087575,
+      "longitude": 39.893837648147255,
+      "status": "red"
+    },
+    {
+      "id": 6,
+      "latitude": 43.496716917179,
+      "longitude": 39.8926747530687,
+      "status": "red"
+    }
+  ]
+}
